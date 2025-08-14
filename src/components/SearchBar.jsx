@@ -25,7 +25,7 @@ export default function SearchBar() {
         value={q}
         onChange={(e) => setQ(e.target.value)}
       />
-      <button className="px-3 sm:px-4 py-2 bg-yellow-400 text-gray-900 font-semibold">
+      <button className="px-5 sm:px-4 py-3 bg-yellow-400 text-gray-900 font-semibold">
         <Search className="w-5 h-5" />
       </button>
     </form>

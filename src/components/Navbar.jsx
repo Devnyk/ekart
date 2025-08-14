@@ -16,7 +16,7 @@ export default function Navbar() {
             <ShoppingCart className="w-6 h-6 text-blue-600" />
           </div>
           <span className="bg-clip-text text-transparent bg-gradient-to-r from-yellow-300 to-white drop-shadow-sm">
-            ShoeKart
+            MyKart
           </span>
         </Link>
 
